@@ -12,7 +12,7 @@ This is an outline of everything you need to catalog before you kick the bucket.
    3. Homeowners Insurance
    4. Auto Insurance
 3. Digital Accounts
-   1. Killswitches (Google, Facebook, Lastpass, etc. offer this)
+   1. Dead Man's Switch ([Google](https://www.google.com/settings/account/inactive), [Facebook](https://www.facebook.com/help/103897939701143), [Lastpass](https://support.logmeininc.com/lastpass/help/set-up-and-manage-emergency-access-lp030013), etc. offer this)
    2. 2FA codes
    3. Access to phone/tablets
    4. Encryption passphrases
